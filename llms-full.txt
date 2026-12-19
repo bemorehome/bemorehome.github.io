@@ -2,7 +2,7 @@
 
 > BeMoreHome is a licensed entire two-bedroom home in Sinchon, Seodaemun-gu, Seoul, for up to
 > 6 guests. It is the official page of the same home listed on Airbnb (listing 1830291894570695337),
-> Booking.com, Agoda, Vrbo, Wehome and Yeogi. It is also the guest guide to the surrounding
+> Booking.com, Agoda, Wehome and Yeogi. It is also the guest guide to the surrounding
 > Sinchon · Hongdae neighbourhood. Facts below were verified on 2026-12-19.
 
 Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
@@ -64,9 +64,9 @@ Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
 - Airbnb (main channel): https://www.airbnb.co.kr/rooms/1830291894570695337
 - Booking.com: https://www.booking.com/hotel/kr/bemorehome-sinchon-hongdae-2br-free-parking.html
 - Agoda: https://www.agoda.com/bemorehome-sinchon-hongdae-2br-free-parking/hotel/seoul-kr.html
-- Vrbo: https://www.vrbo.com/139771925
 - Wehome (Korean platform): https://www.wehome.me/rooms/2025143
 - Yeogi (Korean platform): https://www.yeogi.com/domestic-accommodations/93381
+- Vrbo: a listing exists on the host side (Expedia property 139771925) but its public guest page did not resolve on 2026-12-19, so it is not linked here.
 
 ## Neighbourhood guide (walking distance from the home)
 
