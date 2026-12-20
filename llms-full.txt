@@ -2,8 +2,8 @@
 
 > BeMoreHome is a licensed entire two-bedroom home in Sinchon, Seodaemun-gu, Seoul, for up to
 > 6 guests. It is the official page of the same home listed on Airbnb (listing 1830291894570695337),
-> Booking.com, Agoda, Wehome and Yeogi. It is also the guest guide to the surrounding
-> Sinchon · Hongdae neighbourhood. Facts below were verified on 2026-12-19.
+> Booking.com, Agoda, Vrbo, Wehome and Yeogi. It is also the guest guide to the surrounding
+> Sinchon · Hongdae neighbourhood. Facts below were verified on 2026-12-20.
 
 Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
 
@@ -56,7 +56,7 @@ Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
   about 700 m / 10 minutes on foot. Adult KRW 17,000, child KRW 12,000; about 60–75 minutes to Incheon Airport.
   From Incheon Airport: T1 05:34–23:29 (1F gate 6A), T2 05:14–23:09 (B1 stop 30). From Sinchon: first about 04:20, last about 21:06.
 - Subway: Sinchon Station (Line 2) Exit 2 about 1.2 km / 15–20 min on foot; Hongik University Station
-  (Line 2, Airport Railroad, Gyeongui–Jungang Line) Exit 6 about 1.1 km / 15–17 min on foot (Kakao Map, 2026-12-19).
+  (Line 2, Airport Railroad, Gyeongui–Jungang Line) Exit 6 about 1.1 km / 15–17 min on foot (Kakao Map, 2026-12-20).
 - KTX Seoul Station: about 20 minutes by subway.
 
 ## Booking channels (all the same home)
@@ -66,7 +66,7 @@ Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
 - Agoda: https://www.agoda.com/bemorehome-sinchon-hongdae-2br-free-parking/hotel/seoul-kr.html
 - Wehome (Korean platform): https://www.wehome.me/rooms/2025143
 - Yeogi (Korean platform): https://www.yeogi.com/domestic-accommodations/93381
-- Vrbo: a listing exists on the host side (Expedia property 139771925) but its public guest page did not resolve on 2026-12-19, so it is not linked here.
+- Vrbo: https://www.vrbo.com/139771925 (host property 139771925; shown on the site at the host's request — the public guest page redirects to the Vrbo home page when checked on 2026-12-20)
 
 ## Neighbourhood guide (walking distance from the home)
 
@@ -124,4 +124,4 @@ Languages: / (Korean) · /en/ (English) · /ja/ (Japanese) · /zh/ (Chinese)
   booking channels above.
 - The exact door code, host's private phone number and payment details are never published on this site and
   are sent only through the booking channel.
-- Page updated: 2026-12-19. If a fact looks older than this page, check the Airbnb listing.
+- Page updated: 2026-12-20. If a fact looks older than this page, check the Airbnb listing.

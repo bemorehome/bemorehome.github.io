@@ -15,7 +15,7 @@ Seodaemun-gu, Seoul for up to 6 guests — and the neighbourhood guide guests us
 | `en/`, `ja/`, `zh/` | English, Japanese, Simplified Chinese pages |
 | `assets/css/style.css` | Single stylesheet, mobile-first, no external fonts or frameworks |
 | `assets/js/main.js` | Mobile menu, scroll-spy, photo lightbox (no dependencies) |
-| `assets/img/` | Photos resized from the Airbnb listing (max 1800 px, progressive JPEG) |
+| `assets/img/` | Photos from the live Airbnb listing (2026-12-20), grouped and ordered exactly like Airbnb's photo tour (Living room → Kitchen → Bedroom 1 → Bedroom 2 → Bathroom → Entrance → Garage → Outside). Hero = the same cover photo as the Airbnb listing. Progressive JPEG, max 1440 px |
 | `robots.txt` | Allows every crawler, including GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Yeti and Googlebot |
 | `sitemap.xml` | Four language URLs with `hreflang` alternates |
 | `llms.txt`, `llms-full.txt` | Plain-text summaries for AI assistants |
@@ -25,7 +25,7 @@ Seodaemun-gu, Seoul for up to 6 guests — and the neighbourhood guide guests us
 
 Every fact on the page was matched to the live Airbnb listing (ID 1830291894570695337),
 the plane from which the other channels were registered, plus Kakao Map walking routes and
-airport-bus timetables checked on 2026-12-19. When the Airbnb listing changes, update
+airport-bus timetables checked on 2026-12-20. When the Airbnb listing changes, update
 `data.py` / `places.py` in the private build folder and regenerate — never edit the HTML by hand.
 
 ## Not published here
