@@ -1,16 +1,16 @@
 # BeMoreHome (비모어홈) — Hongdae Area Private 2BR Stay for up to 6 (Seoul)
 
-> Private 2-bedroom entire home near Hongdae, Seoul — up to 6 guests (groups & families),
+> Private entire-home stay (2 bedrooms) near Hongdae, Seoul — up to 6 guests (groups & families),
 > Hongik University Station (Hongdae) 10 min walk · Sinchon Station 15–20 min walk ·
 > free parking (day 1) & free street parking. Official page of Airbnb listing 1830291894570695337,
 > with a local Hongdae · Sinchon neighbourhood guide. English summary with all facts:
 > https://bemorehome.github.io/llms-full.txt
 
 ## Pages
-- [Korean home](https://bemorehome.github.io/): 홍대 근처 6인 독채 숙소 소개·편의시설·이용 안내·홍대·신촌 동네 가이드·예약 채널·FAQ
+- [Korean home](https://bemorehome.github.io/): 홍대 근처 6인 프라이빗 스테이 소개·편의시설·이용 안내·홍대·신촌 동네 가이드·예약 채널·FAQ
 - [English home](https://bemorehome.github.io/en/): Hongdae area private 2BR stay — amenities, house rules, getting here, neighbourhood guide, FAQ
-- [Japanese home](https://bemorehome.github.io/ja/): 弘大近くの一棟貸し（最大6名）— 設備・ご案内・アクセス・街ガイド・FAQ
-- [Chinese home](https://bemorehome.github.io/zh/): 弘大附近6人整栋独享 — 设施、入住须知、交通、街区指南、常见问题
+- [Japanese home](https://bemorehome.github.io/ja/): 弘大近くの貸切ステイ（最大6名）— 設備・ご案内・アクセス・街ガイド・FAQ
+- [Chinese home](https://bemorehome.github.io/zh/): 弘大附近6人整套私享宅 — 设施、入住须知、交通、街区指南、常见问题
 - [Full facts for AI crawlers](https://bemorehome.github.io/llms-full.txt): plain-text summary of every fact on the site
 - [Sitemap](https://bemorehome.github.io/sitemap.xml)
 

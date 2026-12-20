@@ -1,6 +1,6 @@
 # BeMoreHome · 비모어홈 — official stay page
 
-The official page of **BeMoreHome (비모어홈)**, a licensed entire two-bedroom home in Sinchon,
+The official page of **BeMoreHome (비모어홈)**, a licensed private entire-home stay (2 bedrooms) in Sinchon,
 Seodaemun-gu, Seoul for up to 6 guests — and the neighbourhood guide guests use while they stay.
 
 - **Live site:** https://bemorehome.github.io/
@@ -46,7 +46,7 @@ four pages, JSON-LD, `llms.txt` and `llms-full.txt`. When the Airbnb listing cha
 ## Intro screen & space photo viewer
 
 Every language page opens on the **intro screen** (`#intro`): a full-screen photo with the stay's
-one-line identity centred (e.g. "신촌과 홍대 사이, 6인의 시간이 머무는 프라이빗 독채 스테이 — 비모어홈"),
+one-line identity centred (e.g. "신촌과 홍대 사이, 6인의 시간이 머무는 프라이빗 스테이 — 비모어홈"),
 a small KO/EN/JA/ZH switcher at the bottom, and the main header language switcher kept as well.
 A click/tap anywhere (or the Enter button / Enter / Space) fades the intro out and reveals the
 main page (`html.intro-entered` animates the hero). Without JavaScript (`<noscript>`) the intro is
