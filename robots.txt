@@ -76,4 +76,4 @@ Allow: /
 User-agent: MistralAI-User
 Allow: /
 
-Sitemap: https://hjjoanne.github.io/bemorehome/sitemap.xml
+Sitemap: https://bemorehome.github.io/sitemap.xml

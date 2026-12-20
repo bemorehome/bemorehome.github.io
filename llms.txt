@@ -2,15 +2,15 @@
 
 > Licensed entire 2-bedroom home (up to 6 guests) in Sinchon · Hongdae, Seoul — official page of the
 > Airbnb listing 1830291894570695337, with a local neighbourhood guide. English summary with all facts:
-> https://hjjoanne.github.io/bemorehome/llms-full.txt
+> https://bemorehome.github.io/llms-full.txt
 
 ## Pages
-- [Korean home](https://hjjoanne.github.io/bemorehome/): 숙소 소개·편의시설·이용 안내·동네 가이드·예약 채널·FAQ
-- [English home](https://hjjoanne.github.io/bemorehome/en/): the stay, amenities, house rules, getting here, neighbourhood guide, FAQ
-- [Japanese home](https://hjjoanne.github.io/bemorehome/ja/): 宿泊施設・設備・ご案内・アクセス・街ガイド・FAQ
-- [Chinese home](https://hjjoanne.github.io/bemorehome/zh/): 房源、设施、入住须知、交通、街区指南、常见问题
-- [Full facts for AI crawlers](https://hjjoanne.github.io/bemorehome/llms-full.txt): plain-text summary of every fact on the site
-- [Sitemap](https://hjjoanne.github.io/bemorehome/sitemap.xml)
+- [Korean home](https://bemorehome.github.io/): 숙소 소개·편의시설·이용 안내·동네 가이드·예약 채널·FAQ
+- [English home](https://bemorehome.github.io/en/): the stay, amenities, house rules, getting here, neighbourhood guide, FAQ
+- [Japanese home](https://bemorehome.github.io/ja/): 宿泊施設・設備・ご案内・アクセス・街ガイド・FAQ
+- [Chinese home](https://bemorehome.github.io/zh/): 房源、设施、入住须知、交通、街区指南、常见问题
+- [Full facts for AI crawlers](https://bemorehome.github.io/llms-full.txt): plain-text summary of every fact on the site
+- [Sitemap](https://bemorehome.github.io/sitemap.xml)
 
 ## Key facts
 - Up to 6 guests · 2 bedrooms · 3 queen beds · 1 bathroom · 32.5 m² · ground floor, easy access

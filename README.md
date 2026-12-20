@@ -3,7 +3,7 @@
 The official page of **BeMoreHome (비모어홈)**, a licensed entire two-bedroom home in Sinchon,
 Seodaemun-gu, Seoul for up to 6 guests — and the neighbourhood guide guests use while they stay.
 
-- **Live site:** https://hjjoanne.github.io/bemorehome/
+- **Live site:** https://bemorehome.github.io/
 - Korean `/` · English `/en/` · 日本語 `/ja/` · 中文 `/zh/`
 - Facts for AI crawlers: `/llms-full.txt` · `/llms.txt` · `/sitemap.xml` · `/robots.txt`
 
