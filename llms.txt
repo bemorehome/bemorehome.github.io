@@ -1,7 +1,7 @@
 # BeMoreHome (비모어홈) — Hongdae Area Private 2BR Stay for up to 6 (Seoul)
 
 > Private 2-bedroom entire home near Hongdae, Seoul — up to 6 guests (groups & families),
-> Hongik University Station (Hongdae) 15–17 min walk · Sinchon Station 15–20 min walk ·
+> Hongik University Station (Hongdae) 10 min walk · Sinchon Station 15–20 min walk ·
 > free parking (day 1) & free street parking. Official page of Airbnb listing 1830291894570695337,
 > with a local Hongdae · Sinchon neighbourhood guide. English summary with all facts:
 > https://bemorehome.github.io/llms-full.txt
@@ -15,9 +15,9 @@
 - [Sitemap](https://bemorehome.github.io/sitemap.xml)
 
 ## Key facts
-- Up to 6 guests (groups & families) · 2 bedrooms · 3 queen beds · 1 bathroom · 32.5 m² · ground floor, easy access
+- Up to 6 guests (groups & families) · 2 bedrooms · 3 queen beds · 1 bathroom · 44 m² · ground floor, easy access
 - Check-in after 16:00 (self check-in) · check-out by 12:00 · Friday/Saturday check-in needs 2+ nights
-- Near Hongdae: Hongik Univ. Stn. (Hongdae) Exit 6 ~1.1 km / 15–17 min walk · Sinchon Stn. (Line 2) Exit 2 ~1.2 km / 15–20 min walk
+- Near Hongdae: Hongik Univ. Stn. (Hongdae) Exit 6 ~1.1 km / 10 min walk · Sinchon Stn. (Line 2) Exit 2 ~1.2 km / 15–20 min walk
 - Free parking on day 1 (KRW 5,000/day from day 2) · free street parking · airport bus 6002 stop ~700 m
 - Licence: Urban Homestay for Foreign Tourists No. 26221-2026-000258 (Seodaemun-gu, Seoul)
 - Booking: Airbnb, Booking.com, Agoda, Vrbo, Wehome, Yeogi
