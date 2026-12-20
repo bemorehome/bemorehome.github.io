@@ -30,6 +30,8 @@ airport-bus timetables checked on 2026-12-20. When the Airbnb listing changes, u
 
 ## Not published here
 
-Door-lock codes, the cleaning app PIN, personal phone numbers, bank accounts and ID numbers are
-deliberately absent. The property address and the homestay licence number are published because
-Korean law requires the licence to be displayed on listings.
+Door-lock codes, the cleaning app PIN, personal phone numbers, bank accounts, ID numbers, the
+exact street address and unit number, and coordinates are deliberately absent. The page shows
+only the neighbourhood (Sinchon, Seodaemun-gu, Seoul) — the host sends the exact address and
+directions through the booking channel after booking. The homestay licence number and business
+registration number are shown as required.
