@@ -132,6 +132,86 @@
     sections.forEach(function (s) { obs.observe(s.el); });
   }
 
+  // Approximate area map (Leaflet, self-hosted in assets/vendor/leaflet).
+  // Tiles: OpenStreetMap standard tiles (free, no API key). CARTO's basemap now shows an
+  // "API KEY REQUIRED" watermark without a key, so the official OSM tile server is used.
+  // Only a translucent circle is drawn around an offset centre — never a pin or the exact
+  // location. The map starts locked (dragging / wheel / touch zoom off) so scrolling the page
+  // over the map on a phone always scrolls the page; the first click or tap unlocks it.
+  function initAreaMap() {
+    var el = document.getElementById("area-map");
+    if (!el || typeof window.L === "undefined") return;
+    var lat = parseFloat(el.getAttribute("data-lat"));
+    var lng = parseFloat(el.getAttribute("data-lng"));
+    var radius = parseFloat(el.getAttribute("data-radius")) || 650;
+    var zoom = parseInt(el.getAttribute("data-zoom"), 10) || 15;
+    if (!isFinite(lat) || !isFinite(lng)) return;
+    var fb = el.querySelector(".area-map-fallback");
+    if (fb && fb.parentNode) fb.parentNode.removeChild(fb);
+    var map = L.map(el, {
+      center: [lat, lng],
+      zoom: zoom,
+      minZoom: 13,
+      maxZoom: 17,
+      zoomSnap: 0.5,
+      scrollWheelZoom: false,
+      dragging: false,
+      touchZoom: false,
+      boxZoom: false,
+      doubleClickZoom: false,
+      zoomControl: true,
+      attributionControl: true
+    });
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      minZoom: 13,
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    var circle = L.circle([lat, lng], {
+      radius: radius,
+      color: "#653d29",
+      weight: 2,
+      opacity: 0.9,
+      fillColor: "#653d29",
+      fillOpacity: 0.16,
+      interactive: false
+    }).addTo(map);
+    map.fitBounds(circle.getBounds(), { padding: [22, 22] });
+
+    el.classList.add("is-locked");
+    var unlocked = false;
+    var unlockBtn = document.createElement("button");
+    unlockBtn.type = "button";
+    unlockBtn.className = "area-map-unlock";
+    unlockBtn.textContent = el.getAttribute("data-hint") || "Click or tap the map to pan and zoom";
+    el.appendChild(unlockBtn);
+
+    function unlock() {
+      if (unlocked) return;
+      unlocked = true;
+      el.classList.remove("is-locked");
+      map.dragging.enable();
+      map.touchZoom.enable();
+      map.doubleClickZoom.enable();
+      map.scrollWheelZoom.enable();
+      if (unlockBtn.parentNode) unlockBtn.parentNode.removeChild(unlockBtn);
+    }
+    unlockBtn.addEventListener("click", function (ev) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      unlock();
+    });
+    el.addEventListener("click", function () { unlock(); });
+    // Hand mouse-wheel back to the page as soon as the pointer leaves the map.
+    el.addEventListener("mouseleave", function () {
+      if (unlocked) map.scrollWheelZoom.disable();
+    });
+    el.addEventListener("mouseenter", function () {
+      if (unlocked) map.scrollWheelZoom.enable();
+    });
+  }
+  initAreaMap();
+
   // Lightbox for the photo gallery
   var lb = document.getElementById("lightbox");
   if (lb && typeof lb.showModal === "function") {
